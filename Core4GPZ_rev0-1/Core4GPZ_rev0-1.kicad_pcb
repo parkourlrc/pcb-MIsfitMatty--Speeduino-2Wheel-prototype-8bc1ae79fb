@@ -578,7 +578,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
-			(at 0 -1.82 180)
+			(at -3.44175 0.072 180)
 			(layer "F.SilkS")
 			(uuid "04ffbc7a-2255-4fe5-905b-1d4b1cbbf933")
 			(effects
@@ -843,7 +843,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
-			(at 0 1.651 360)
+			(at 0 1.651 0)
 			(layer "F.SilkS")
 			(uuid "47d2aa05-51ad-421f-bcb6-6e4ba04c7ce5")
 			(effects
@@ -854,7 +854,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1.65 360)
+			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "f619f027-da3b-48a0-9524-23ea6baff719")
 			(effects
@@ -1048,7 +1048,7 @@
 			(uuid "6718a93a-60b1-456b-85f6-9a211db59d78")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "b4552fc8-a4ce-4071-b9d7-47f2b374af0b")
 			(effects
@@ -2726,7 +2726,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
-			(at 0 -1.82 90)
+			(at -3.53 0 -90)
 			(layer "F.SilkS")
 			(uuid "2ed6114b-891f-4e4e-a946-2e3985a960f9")
 			(effects
@@ -7554,7 +7554,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
-			(at 0 -1.65 360)
+			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "145929ca-0309-4580-adc2-a163ed3b4b56")
 			(effects
@@ -7565,7 +7565,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at -0.143 -3.048 360)
+			(at -0.143 -3.048 0)
 			(layer "F.Fab")
 			(uuid "c13ee407-7868-41d0-85bd-ea815813ca39")
 			(effects
@@ -7759,7 +7759,7 @@
 			(uuid "0c75363a-e5f2-4830-ad62-90a99c73fad9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "9741d036-73c8-4019-9527-3b9eec21806b")
 			(effects
@@ -11038,7 +11038,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R12"
-			(at -3.784 -0.127 360)
+			(at -3.784 -0.127 0)
 			(layer "F.SilkS")
 			(uuid "bebbbe7e-4074-4281-8165-ed41a46c897a")
 			(effects
@@ -11049,7 +11049,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.82 360)
+			(at 0 1.82 0)
 			(layer "F.Fab")
 			(uuid "ef22089a-ee2c-4f9b-b9f8-7e6857a602ae")
 			(effects
@@ -11256,7 +11256,7 @@
 			(uuid "23f3a361-5c66-414d-aa4a-d54ec72cf156")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "fbd6c587-290f-4e4a-946e-3cf8fc81067c")
 			(effects

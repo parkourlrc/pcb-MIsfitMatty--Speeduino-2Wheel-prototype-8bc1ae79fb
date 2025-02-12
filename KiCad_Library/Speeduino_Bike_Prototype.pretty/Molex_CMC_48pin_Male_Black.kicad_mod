@@ -51,7 +51,7 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "5007620481"
 		(at -0.15 2.5 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -145,19 +145,6 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "01743e6b-98c4-456f-a6eb-3a3eafd1b991")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(fp_text user "FRONT"
-		(at -2.6 -1.35 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "0eef53a2-1c91-4a12-9495-79c0f89e8586")
 		(effects
 			(font
 				(size 1 1)
@@ -353,6 +340,19 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "e6598937-32c8-4b98-9b3b-055729388c3c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "FRONT"
+		(at -2.6 -1.35 0)
+		(unlocked yes)
+		(layer "Eco1.User")
+		(uuid "0eef53a2-1c91-4a12-9495-79c0f89e8586")
 		(effects
 			(font
 				(size 1 1)
