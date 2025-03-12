@@ -3590,15 +3590,15 @@
 			)
 		)
 		(property "Value" "TinyWB_Module_DIYEFI"
-			(at 6.858 10.414 0)
+			(at 8.128 10.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Bike_Prototype_LIB:TinyWB_module"
+			(at 0.508 -14.986 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3607,7 +3607,7 @@
 			)
 		)
 		(property "Datasheet" "https://diy-efi.co.uk/knowledge-base/tinywb-wideband-controller"
-			(at 0 0 0)
+			(at 1.524 -20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3625,7 +3625,7 @@
 			)
 		)
 		(property "Shop" "https://diy-efi.co.uk/product/tinywb_module"
-			(at 0 0 0)
+			(at -0.254 -17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3684,7 +3684,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 10.16 270)
+				(at -3.81 10.16 270)
 				(length 2.54)
 				(name "+5V"
 					(effects
@@ -3702,7 +3702,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -10.16 90)
+				(at -3.81 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects

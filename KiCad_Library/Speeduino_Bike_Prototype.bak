@@ -3590,14 +3590,14 @@
 			)
 		)
 		(property "Value" "TinyWB_Module_DIYEFI"
-			(at 6.858 10.414 0)
+			(at 8.128 10.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Bike_Prototype_LIB:TinyWB_module"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3616,6 +3616,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Shop" "https://diy-efi.co.uk/product/tinywb_module"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3675,7 +3684,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 10.16 270)
+				(at -3.81 10.16 270)
 				(length 2.54)
 				(name "+5V"
 					(effects
@@ -3693,7 +3702,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -10.16 90)
+				(at -3.81 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
